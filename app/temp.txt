@@ -1,0 +1,39 @@
+Algoritmo "Procedimento"
+Var
+        Procedimento MensagemMotivacional()
+        inicio
+        escreva("Parabéns pela conquista")
+        fimprocedimento
+Inicio
+      MensagemMotivacional()
+Fimalgoritmo
+
+Algoritmo "Procedimento"
+Var
+nome: caractere
+        Procedimento Saudacao()
+        inicio
+        escreval("Diga o seu nome")
+        leia(nome)
+        escreva("Seja bem-vindo ", nome)
+        fimprocedimento
+Inicio
+      Saudacao()
+Fimalgoritmo
+
+Algoritmo "Procedimento"
+Var
+Num: inteiro
+        Procedimento negativoEpositivo()
+        inicio
+        escreval("Diigite um número")
+        leia(Num)
+        Se Num > 0 Entao
+           escreval(Num, " É positivo")
+        Senao
+           escreval(Num, " É negativo")
+        fimse
+        fimprocedimento
+Inicio
+      negativoEpositivo()
+Fimalgoritmo

@@ -3,21 +3,32 @@ import { StyleSheet } from "react-native";
 
 export const Styles = StyleSheet.create ({
     container:{
-        gap: 18
+        flex:1,
+        justifyContent:"flex-start",
+        alignItems:"center"
     }, 
-    display:{
-        padding:10,
-        backgroundColor:"#e6eae1"
+    buttonss:{
+        flexDirection:"row",
+        flexWrap:"wrap",
     },
-    txtOper:{
-        color:"#000"
-    },
-    txtRest:{
-        color:"#000"
-    },
-    Btn: {
-        backgroundColor:"#f92",
-        borderRadius: 15,
-        padding:20,
     }
+)
+
+export const displayModel = StyleSheet.create ({
+    display:{
+        flex:1,
+        padding:20,
+        justifyContent:"center",
+        alignItems:"flex-end",
+        backgroundColor:"#444",
+        width:"100%",
+    },
+    textDisplayRes:{
+        fontSize:50,
+        color:"#fff",
+    },
+    textDisplayOper:{
+        fontSize:25,
+        color:"#fff",
+    },
 })
